@@ -1,11 +1,13 @@
 ### Hi, I'm Ridham 👋
 
-I turn analytics and AI into products that ship. I work where **finance meets AI agents**, building LLM tools that read messy real-world input and turn it into structured, checkable output.
+**Analytics. AI. Product execution.** I work across supply chain, operational finance and automation, building LLM tools that turn messy real-world input into structured, checkable output.
 
 **Featured projects**
 
-- **[Charis](https://github.com/ridhampatoliya/Charis)**: a Chrome extension that tailors your resume to a LinkedIn job post *without inventing facts*. It uses schema-validated LLM output and ATS-safe PDF and DOCX export.
+- **[Charis](https://github.com/ridhampatoliya/Charis)**: a Chrome extension that tailors your resume to a LinkedIn job post *without inventing facts*. A fact-check eval found 0 invented facts across 30 runs, and it has CI-tested PDF and DOCX export.
 - **[FlypSyde](https://github.com/ridhampatoliya/FlypSyde)**: a Telegram bot that turns research notes into trades. Claude scores each idea's conviction, and hard risk limits (daily cap, stop-losses, PDT guard) plus one-tap approval sit between the model and the broker.
 - **[R Short Course](https://github.com/ridhampatoliya/R_Short_Course)**: an intro-to-R workshop I taught through Texas A&M HPRC.
 
-**Find me:** [Portfolio](https://portfolio-ten-eta-8e312b3sau.vercel.app) · Fremont, CA
+**Writing:** [Signal & Supply](https://ridhampatoliya.com/signal-supply/), my daily brief on tech and supply chain: chips, critical minerals, shipping, grid power and export controls.
+
+**Find me:** [ridhampatoliya.com](https://ridhampatoliya.com) · Fremont, CA
